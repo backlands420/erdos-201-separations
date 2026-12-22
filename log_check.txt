@@ -1,0 +1,14 @@
+N=5 largest 3-AP-free subset 3 (claimed 3) OK nodes 11 0.0s
+N=11 largest 3-AP-free subset 5 (claimed 5) OK nodes 110 0.0s
+N=13 largest 3-AP-free subset 6 (claimed 6) OK nodes 230 0.0s
+N=16 largest 3-AP-free subset 7 (claimed 7) OK nodes 438 0.0s
+N=27 largest 3-AP-free subset 10 (claimed 10) OK nodes 8389 0.0s
+N=31 largest 3-AP-free subset 11 (claimed 11) OK nodes 32104 0.0s
+N=35 largest 3-AP-free subset 12 (claimed 12) OK nodes 155467 2.5s
+N=38 largest 3-AP-free subset 13 (claimed 13) OK nodes 384986 7.4s
+N=41 largest 3-AP-free subset 14 (claimed 14) OK nodes 606069 6.4s
+N=46 largest 3-AP-free subset 15 (claimed 15) OK nodes 2419217 11.4s
+N=55 largest 3-AP-free subset 17 (claimed 17) OK nodes 10157932 35.9s
+N=59 largest 3-AP-free subset 18 (claimed 18) OK nodes 32759579 67.9s
+N=63 largest 3-AP-free subset 19 (claimed 19) OK nodes 13456152 5.9s
+N=75 largest 3-AP-free subset 21 (claimed 21) OK nodes 431779036 181.6s

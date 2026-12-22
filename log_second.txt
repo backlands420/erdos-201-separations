@@ -1,0 +1,18 @@
+a=3 size 5 distinct/sorted true alpha 3 OK wit ok true nodes 11 0.001s
+a=5 size 11 distinct/sorted true alpha 5 OK wit ok true nodes 84 0s
+a=6 size 13 distinct/sorted true alpha 6 OK wit ok true nodes 139 0s
+a=7 size 16 distinct/sorted true alpha 7 OK wit ok true nodes 257 0s
+a=10 size 27 distinct/sorted true alpha 10 OK wit ok true nodes 3260 0.005s
+a=11 size 31 distinct/sorted true alpha 11 OK wit ok true nodes 9599 0.014s
+a=12 size 35 distinct/sorted true alpha 12 OK wit ok true nodes 32099 2.596s
+a=13 size 38 distinct/sorted true alpha 13 OK wit ok true nodes 61888 0.011s
+a=14 size 41 distinct/sorted true alpha 14 OK wit ok true nodes 99894 2.502s
+a=15 size 46 distinct/sorted true alpha 15 OK wit ok true nodes 334325 1.797s
+  suffix 55 alpha 17 7.3s
+a=17 size 55 distinct/sorted true alpha 17 OK wit ok true nodes 846320 9.401s
+  suffix 58 alpha 18 5.6s
+a=18 size 59 distinct/sorted true alpha 18 OK wit ok true nodes 2232666 24.21s
+a=19 size 63 distinct/sorted true alpha 19 OK wit ok true nodes 1147733 13.903s
+  suffix 75 alpha 21 9.6s
+a=21 size 75 distinct/sorted true alpha 21 OK wit ok true nodes 21349799 97.007s
+R3 75 = 22 first N: 1,2,4,5,9,11,13,14,20,24,26,30,32,36,40,41,51,54,58,63,71,74 R3(41)= 16 wit ok true 5450211 28.619s
